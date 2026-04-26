@@ -1,11 +1,3 @@
-"""
-PART C - Cross-Exchange Arbitrage Paper Trading Bot  v3.5
-Bitget vs MEXC · Public API only · No API key · No real orders
-
-██████████████████████████████████████████████████████████
-  🚀  ARBITRAGE MONITOR  –  Đẹp hơn ảnh mẫu  v3.5
-██████████████████████████████████████████████████████████
-
 Run:
     pip install requests
     py partC_arbitrage_paper_bot_v3.py
